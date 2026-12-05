@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATF Press Kit</title>
+<style>
+:root{
+  --bg:#f4f1ea; --surface:#fffdf8; --ink:#14212e; --muted:#5b6876; --line:#ddd6c8;
+  --accent:#c2562b; --deep:#0e2a3d; --deep-ink:#f4f1ea; --sea:#1f6f78;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b1620; --surface:#12212e; --ink:#eae6dc; --muted:#98a6b3; --line:#243646;
+    --accent:#ef8a5c; --deep:#06101a; --deep-ink:#eae6dc; --sea:#5fb3bb;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b1620; --surface:#12212e; --ink:#eae6dc; --muted:#98a6b3; --line:#243646;
+  --accent:#ef8a5c; --deep:#06101a; --deep-ink:#eae6dc; --sea:#5fb3bb;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3,.label,button,nav{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--deep-ink);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+nav .wrap{display:flex;gap:22px;align-items:center;overflow-x:auto;white-space:nowrap;padding-top:12px;padding-bottom:12px}
+nav a{color:inherit;text-decoration:none;opacity:.8}
+nav a:hover{opacity:1}
+nav b{margin-right:auto;letter-spacing:.3em;opacity:1}
+.hero{background:var(--deep);color:var(--deep-ink);padding:84px 0 96px;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-40px;bottom:-10px;width:min(560px,90%);opacity:.22}
+.hero .label{color:var(--accent);letter-spacing:.25em;text-transform:uppercase;font-size:13px;margin:0 0 14px}
+.hero h1{font-size:clamp(72px,16vw,160px);line-height:.9;letter-spacing:.06em;margin:0 0 18px}
+.hero p.tag{font-size:clamp(19px,3vw,26px);max-width:620px;margin:0;font-style:italic;position:relative}
+.hero .meta{margin-top:28px;font-family:"Trebuchet MS",sans-serif;font-size:14px;letter-spacing:.1em;text-transform:uppercase;opacity:.75;position:relative}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+h2{font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:var(--accent);margin:0 0 22px}
+h3{margin:0 0 6px;font-size:20px}
+.lead{font-size:clamp(22px,3.4vw,30px);line-height:1.4;max-width:780px;margin:0 0 20px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card .k{font:12px "Trebuchet MS",sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.bio{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px 22px 18px;margin-bottom:18px}
+.bio p{margin:0 0 12px}
+button{cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px}
+button:hover{background:var(--ink);color:var(--bg)}
+.todo{border:2px dashed var(--line);border-radius:10px;padding:22px;color:var(--muted);text-align:center;font-family:"Trebuchet MS",sans-serif;font-size:15px}
+.todo b{display:block;color:var(--ink);margin-bottom:2px}
+.ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px}
+footer{background:var(--deep);color:var(--deep-ink);padding:40px 0;font:14px "Trebuchet MS",sans-serif;text-align:center;opacity:.95}
+.note{font:14px "Trebuchet MS",sans-serif;color:var(--muted);margin-top:14px}
+@media (max-width:560px){section{padding:44px 0}.hero{padding:60px 0 72px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>ATF</b><a href="#about">About</a><a href="#bio">Bio</a><a href="#music">Music</a><a href="#photos">Photos</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+  <svg viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+    <path d="M200 20v210M200 30c60 40 90 110 95 180H200M190 70c-35 30-60 85-65 140h65"/>
+    <path d="M60 240h280c-20 30-60 44-140 44S80 270 60 240z"/>
+    <path d="M0 290c40-14 80-14 120 0s80 14 120 0 80-14 160 0"/>
+  </svg>
+  <div class="wrap">
+    <p class="label">Official press kit</p>
+    <h1>ATF</h1>
+    <p class="tag">Music has no borders, so we sail it and see to which beautiful port it takes us next.</p>
+    <p class="meta">Producer &middot; Songwriter &middot; Web Recording Artist &middot; UK</p>
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <h2>At a glance</h2>
+  <p class="lead">ATF is the project of producer and songwriter Junior Murrell: serious, cross-platform songwriting and production, made for the open water of the web.</p>
+  <div class="grid">
+    <div class="card"><div class="k">Artist</div><h3>ATF</h3></div>
+    <div class="card"><div class="k">Behind the project</div><h3>Junior Murrell</h3></div>
+    <div class="card"><div class="k">Based in</div><h3>United Kingdom</h3></div>
+    <div class="card"><div class="k">Designation</div><h3>WRA &mdash; Web Recording Artist</h3></div>
+    <div class="card"><div class="k">Focus</div><h3>Cross-platform songwriting &amp; production</h3></div>
+  </div>
+</div></section>
+
+<section id="bio"><div class="wrap">
+  <h2>Biography</h2>
+
+  <div class="bio">
+    <h3>One-liner</h3>
+    <p id="b1">ATF is the UK-based web recording project of producer and songwriter Junior Murrell.</p>
+    <button data-copy="b1">Copy</button>
+  </div>
+
+  <div class="bio">
+    <h3>Short bio</h3>
+    <p id="b2">ATF is a UK-based project of producer and songwriter Junior Murrell, a Web Recording Artist (WRA). ATF is about serious cross-platform songwriting and production. Music has no borders, so we sail it and see to which beautiful port it takes us next. Come along for the ride!</p>
+    <button data-copy="b2">Copy</button>
+  </div>
+
+  <div class="bio">
+    <h3>Full bio</h3>
+    <p id="b3">ATF is a UK-based project of producer and songwriter Junior Murrell, and a Web Recording Artist (WRA) in the truest sense: the music is made, released and shared across the platforms where listeners actually are.</p>
+    <p>ATF takes songwriting and production seriously, and treats genre and platform as waypoints rather than walls. Music has no borders, so ATF sails it and sees to which beautiful port it takes the next song.</p>
+    <p>Come along for the ride! &mdash; Junior Murrell (ATF)</p>
+    <button data-copy="b3">Copy</button>
+  </div>
+  <p class="note">Wording stays within what has been supplied. Add milestones, releases and credits below as they are confirmed.</p>
+</div></section>
+
+<section id="music"><div class="wrap">
+  <h2>Music &amp; links</h2>
+  <div class="grid">
+    <div class="todo"><b>Featured release</b>Title, release date, cover art, streaming link</div>
+    <div class="todo"><b>Streaming &amp; social</b>Spotify, Apple Music, YouTube, Instagram, etc.</div>
+    <div class="todo"><b>Press quotes &amp; credits</b>Add only real, attributable quotes</div>
+  </div>
+</div></section>
+
+<section id="photos"><div class="wrap">
+  <h2>Photos &amp; logo</h2>
+  <div class="grid">
+    <div class="todo ph"><b>Press photo</b>High-res, landscape</div>
+    <div class="todo ph"><b>Press photo</b>High-res, portrait</div>
+    <div class="todo ph"><b>ATF logo</b>PNG / SVG, light &amp; dark</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Press contact</h2>
+  <div class="card">
+    <h3>Junior Murrell (ATF)</h3>
+    <p style="margin:6px 0 0;color:var(--muted)">Email, website and booking details to be added.</p>
+  </div>
+</div></section>
+
+<footer>&copy; ATF &middot; Junior Murrell. All rights reserved.</footer>
+
+<script>
+document.querySelectorAll('button[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy);
+    var text=el.innerText;
+    if(b.dataset.copy==='b3'){text=Array.prototype.map.call(el.parentNode.querySelectorAll('p'),function(p){return p.innerText}).join('\n\n')}
+    var done=function(){var t=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=t},1400)};
+    try{navigator.clipboard.writeText(text).then(done,function(){})}catch(e){}
+  });
+});
+</script>
+</body>
+</html>
